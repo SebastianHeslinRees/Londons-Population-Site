@@ -12,8 +12,7 @@ import { figures, formatNumber, formatSigned } from "$lib/data/london";
 
 ## Population Change
 
-London's {figures.year} population was {formatNumber(figures.population.now)}. The first chart below shows the {figures.year} MYE in the context of previous estimates. The annual change in population fell to {formatSigned(figures.change2020)} in 2020 and {formatSigned(figures.change2021)} in 2021, and then recovered. We attribute this temporary decrease in population to the COVID-19 pandemic.
-
+London's {figures.year} population was {formatNumber(figures.population.now)}. The first chart below shows the {figures.year} mid year estimate in the context of previous estimates. The annual change in population fell to {formatSigned(figures.change2020)} in 2020 and {formatSigned(figures.change2021)} in 2021, and then recovered.
 <Chart
  title="Population, London"
  subtitle="Mid-year population estimates (persons)"

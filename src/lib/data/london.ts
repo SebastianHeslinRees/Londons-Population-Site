@@ -4,6 +4,7 @@ import londonAgeGroups from '$lib/data/londonAgeGroups.json' with { type: 'json'
 import londonAgeSexPyramid from '$lib/data/londonAgeSexPyramidData.json' with { type: 'json' };
 import londonAgeStructure from '$lib/data/londonAgeStructure.json' with { type: 'json' };
 import londonComponentsOfChange from '$lib/data/londonComponentsOfChange.json' with { type: 'json' };
+import londonNetMigrationByAge from '$lib/data/londonNetMigrationByAge.json' with { type: 'json' };
 import londonPopulationBySex from '$lib/data/londonPopulationBySex.json' with { type: 'json' };
 import londonPopulationTotal from '$lib/data/londonPopulationTotal.json' with { type: 'json' };
 
@@ -64,6 +65,13 @@ export const datasets: Record<string, ChartDataRow[]> = {
 			...series(componentRows, 'london_total_net_migration', 'Total')
 		],
 		'london_net_migration'
+	),
+	london_net_migration_by_age: relabel(
+		(londonNetMigrationByAge as ChartDataRow[]).map((row) => ({
+			...row,
+			dataset: 'london_net_migration_by_age'
+		})),
+		'london_net_migration_by_age'
 	),
 	london_age_structure: (londonAgeStructure as SourceRow[]).map((r) => ({
 		dataset: 'london_age_structure',

@@ -7,6 +7,7 @@ separate parquet exports. This script reads only the single CSV and writes:
   - src/lib/data/londonAgeStructure.json      population per single year of age, latest year
   - src/lib/data/londonAgeGroups.json         primary/secondary school age + 65-plus per year
   - src/lib/data/londonComponentsOfChange.json births/deaths/migration per year
+  - src/lib/data/londonNetMigrationByAge.json domestic/international/total net migration by age
 
 Usage: python3 scripts/build_london_from_single_source.py /path/to/london_sex_age_totals.csv
 """
@@ -27,6 +28,7 @@ LATEST_YEAR = 2025
 PRIMARY_SCHOOL_AGE = (5, 10)
 SECONDARY_SCHOOL_AGE = (11, 15)
 OLDER_AGE = (65, 90)
+AGE_BAND_WIDTH = 5
 
 
 def read_source(path: Path) -> pd.DataFrame:
@@ -126,6 +128,33 @@ def build_components_of_change(df: pd.DataFrame) -> list[dict]:
     return rows
 
 
+def build_net_migration_by_age(df: pd.DataFrame) -> list[dict]:
+    rows = []
+    internal_col = f"internal_net_{LATEST_YEAR}"
+    international_col = f"international_net_{LATEST_YEAR}"
+
+    for age_from in range(0, 91, AGE_BAND_WIDTH):
+        age_to = age_from + AGE_BAND_WIDTH - 1
+        if age_to < 90:
+            band = df[df["age"].between(age_from, age_to)]
+        else:
+            band = df[df["age"] >= age_from]
+
+        domestic = float(band[internal_col].sum())
+        international = float(band[international_col].sum())
+        age_band = f"{age_from}-{age_to}" if age_to < 90 else "90+"
+        rows.append({"dataset": "london_net_migration_by_age", "xd": age_band, "b": "Domestic", "y": domestic})
+        rows.append(
+            {
+                "dataset": "london_net_migration_by_age",
+                "xd": age_band,
+                "b": "International",
+                "y": international,
+            }
+        )
+    return rows
+
+
 def main() -> None:
     source = Path(sys.argv[1]) if len(sys.argv) > 1 else DEFAULT_INPUT
     if not source.exists():
@@ -137,6 +166,7 @@ def main() -> None:
     write_json(build_age_structure(df), DATA_DIR / "londonAgeStructure.json")
     write_json(build_age_groups(df), DATA_DIR / "londonAgeGroups.json")
     write_json(build_components_of_change(df), DATA_DIR / "londonComponentsOfChange.json")
+    write_json(build_net_migration_by_age(df), DATA_DIR / "londonNetMigrationByAge.json")
 
 
 if __name__ == "__main__":

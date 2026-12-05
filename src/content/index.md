@@ -12,7 +12,7 @@ import { figures } from "$lib/data/london";
 
 ## Introduction
 
-The {figures.year} mid-year estimate (MYE) is the latest official estimate of the population for local authorities in England and Wales. Estimates are produced annually by the Office for National Statistics (ONS).
+The {figures.year} mid-year estimate (MYE) is the latest official estimate of the population for local authorities in England and Wales. Estimates are produced annually by the [Office for National Statistics (ONS)](https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationestimates/bulletins/populationestimatesforenglandandwales/mid2025).
 
 This site describes London's population now and how it has changed since 2011. It covers:
 

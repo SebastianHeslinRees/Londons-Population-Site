@@ -22,6 +22,16 @@ const colorsMigration = $derived({
 	}
 });
 
+const colorsNetMigrationByAge = $derived({
+	colorScale: {
+		domain: ['International', 'Domestic'],
+		range: [
+			theme.tokenNameToValue('palette.blue.500'),
+			theme.tokenNameToValue('palette.darkpink.500')
+		]
+	}
+});
+
 const colorsAgeGroups = $derived({
 	colorScale: {
 		domain: ['Primary school', 'Secondary school', '65 and over'],
@@ -102,6 +112,19 @@ class ChartOptionsClass {
 			includeZeroLine: true,
 			autoDodgeLabels: true,
 			...colorsMigration
+		},
+
+		london_net_migration_by_age: {
+			chartType: 'barChartHorizontal',
+			type: 'character',
+			ytickformat: '.2s',
+			tooltipFormatValue: ',.0f',
+			timeperiod_type: null,
+			includeZeroLine: true,
+			marginLeft: 70,
+			x_order:
+				'0-4|5-9|10-14|15-19|20-24|25-29|30-34|35-39|40-44|45-49|50-54|55-59|60-64|65-69|70-74|75-79|80-84|85-89|90+',
+			...colorsNetMigrationByAge
 		},
 
 		london_age_structure: {

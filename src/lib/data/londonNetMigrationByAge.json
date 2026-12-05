@@ -1,0 +1,230 @@
+[
+ {
+  "dataset": "london_net_migration_by_age",
+  "xd": "0-4",
+  "b": "Domestic",
+  "y": -16854.0
+ },
+ {
+  "dataset": "london_net_migration_by_age",
+  "xd": "0-4",
+  "b": "International",
+  "y": 5183.0
+ },
+ {
+  "dataset": "london_net_migration_by_age",
+  "xd": "5-9",
+  "b": "Domestic",
+  "y": -10780.0
+ },
+ {
+  "dataset": "london_net_migration_by_age",
+  "xd": "5-9",
+  "b": "International",
+  "y": -388.0
+ },
+ {
+  "dataset": "london_net_migration_by_age",
+  "xd": "10-14",
+  "b": "Domestic",
+  "y": -9388.0
+ },
+ {
+  "dataset": "london_net_migration_by_age",
+  "xd": "10-14",
+  "b": "International",
+  "y": -431.0
+ },
+ {
+  "dataset": "london_net_migration_by_age",
+  "xd": "15-19",
+  "b": "Domestic",
+  "y": -18082.0
+ },
+ {
+  "dataset": "london_net_migration_by_age",
+  "xd": "15-19",
+  "b": "International",
+  "y": 8421.0
+ },
+ {
+  "dataset": "london_net_migration_by_age",
+  "xd": "20-24",
+  "b": "Domestic",
+  "y": 30356.0
+ },
+ {
+  "dataset": "london_net_migration_by_age",
+  "xd": "20-24",
+  "b": "International",
+  "y": 30461.0
+ },
+ {
+  "dataset": "london_net_migration_by_age",
+  "xd": "25-29",
+  "b": "Domestic",
+  "y": 2039.0
+ },
+ {
+  "dataset": "london_net_migration_by_age",
+  "xd": "25-29",
+  "b": "International",
+  "y": 13580.0
+ },
+ {
+  "dataset": "london_net_migration_by_age",
+  "xd": "30-34",
+  "b": "Domestic",
+  "y": -25678.0
+ },
+ {
+  "dataset": "london_net_migration_by_age",
+  "xd": "30-34",
+  "b": "International",
+  "y": -1180.0
+ },
+ {
+  "dataset": "london_net_migration_by_age",
+  "xd": "35-39",
+  "b": "Domestic",
+  "y": -23542.0
+ },
+ {
+  "dataset": "london_net_migration_by_age",
+  "xd": "35-39",
+  "b": "International",
+  "y": -2724.0
+ },
+ {
+  "dataset": "london_net_migration_by_age",
+  "xd": "40-44",
+  "b": "Domestic",
+  "y": -15779.0
+ },
+ {
+  "dataset": "london_net_migration_by_age",
+  "xd": "40-44",
+  "b": "International",
+  "y": -1582.0
+ },
+ {
+  "dataset": "london_net_migration_by_age",
+  "xd": "45-49",
+  "b": "Domestic",
+  "y": -10060.0
+ },
+ {
+  "dataset": "london_net_migration_by_age",
+  "xd": "45-49",
+  "b": "International",
+  "y": -1094.0
+ },
+ {
+  "dataset": "london_net_migration_by_age",
+  "xd": "50-54",
+  "b": "Domestic",
+  "y": -7511.0
+ },
+ {
+  "dataset": "london_net_migration_by_age",
+  "xd": "50-54",
+  "b": "International",
+  "y": -429.0
+ },
+ {
+  "dataset": "london_net_migration_by_age",
+  "xd": "55-59",
+  "b": "Domestic",
+  "y": -7217.0
+ },
+ {
+  "dataset": "london_net_migration_by_age",
+  "xd": "55-59",
+  "b": "International",
+  "y": -48.0
+ },
+ {
+  "dataset": "london_net_migration_by_age",
+  "xd": "60-64",
+  "b": "Domestic",
+  "y": -6419.0
+ },
+ {
+  "dataset": "london_net_migration_by_age",
+  "xd": "60-64",
+  "b": "International",
+  "y": 232.0
+ },
+ {
+  "dataset": "london_net_migration_by_age",
+  "xd": "65-69",
+  "b": "Domestic",
+  "y": -5145.0
+ },
+ {
+  "dataset": "london_net_migration_by_age",
+  "xd": "65-69",
+  "b": "International",
+  "y": 342.0
+ },
+ {
+  "dataset": "london_net_migration_by_age",
+  "xd": "70-74",
+  "b": "Domestic",
+  "y": -2828.0
+ },
+ {
+  "dataset": "london_net_migration_by_age",
+  "xd": "70-74",
+  "b": "International",
+  "y": 802.0
+ },
+ {
+  "dataset": "london_net_migration_by_age",
+  "xd": "75-79",
+  "b": "Domestic",
+  "y": -2030.0
+ },
+ {
+  "dataset": "london_net_migration_by_age",
+  "xd": "75-79",
+  "b": "International",
+  "y": 430.0
+ },
+ {
+  "dataset": "london_net_migration_by_age",
+  "xd": "80-84",
+  "b": "Domestic",
+  "y": -1156.0
+ },
+ {
+  "dataset": "london_net_migration_by_age",
+  "xd": "80-84",
+  "b": "International",
+  "y": 225.0
+ },
+ {
+  "dataset": "london_net_migration_by_age",
+  "xd": "85-89",
+  "b": "Domestic",
+  "y": -960.0
+ },
+ {
+  "dataset": "london_net_migration_by_age",
+  "xd": "85-89",
+  "b": "International",
+  "y": 38.0
+ },
+ {
+  "dataset": "london_net_migration_by_age",
+  "xd": "90+",
+  "b": "Domestic",
+  "y": -927.0
+ },
+ {
+  "dataset": "london_net_migration_by_age",
+  "xd": "90+",
+  "b": "International",
+  "y": 1.0
+ }
+]
